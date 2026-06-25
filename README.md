@@ -40,41 +40,41 @@ L'expérience utilisateur (UX) de ChatAssistant IA a été conçue pour être à
 
 ---
 
-## 📊 Pipeline de Recherche & Choix Algorithmiques (Les Notebooks)
+## Pipeline de Recherche & Choix Algorithmiques (Les Notebooks)
 
 Le cœur algorithmique du projet repose sur une démarche expérimentale rigoureuse documentée à travers **4 Notebooks de recherche**[cite: 1] :
 
-### 📂 01. Nettoyage du Corpus & Analyse Exploratoire (EDA)
+### 01. Nettoyage du Corpus & Analyse Exploratoire (EDA)
 * **Objectif :** Maîtriser la morphologie textuelle et éliminer le bruit linguistique des données brutes (~53k exemples)[cite: 1].
 * **Pipeline NLP robuste :** Normalisation textuelle, cartographie dynamique du langage familier (*Slang Mapping* via dictionnaire personnalisé), nettoyage chirurgical par expressions régulières (Regex) des URLs, mentions, hashtags, suivie d'une lemmatisation via `NLTK` avec conservation sélective des négations[cite: 1].
 
-### 📂 02. Expérimentation I : Word2Vec + SMOTE + XGBoost
+### 02. Expérimentation I : Word2Vec + SMOTE + XGBoost
 * **Vectorisation :** Entraînement d'un modèle **Word2Vec (Skip-gram)** de dimension 150 (`window=5`, `epochs=10`)[cite: 1].
 * **Gestion du déséquilibre :** Application de l'algorithme **SMOTE** (Synthetic Minority Over-sampling Technique) pour rééquilibrer les classes selon un ratio de 13:1 et éviter l'overfitting[cite: 1].
 * **Classification :** Modèle ensembliste **XGBoost Classifier**[cite: 1].
 
-### 📂 03. Expérimentation II : BERT + Class Weights + SVM
+### 03. Expérimentation II : BERT + Class Weights + SVM
 * **Extraction d'embeddings :** Exploitation du modèle pré-entraîné `all-MiniLM-L6-v2` (**BERT** distillé) via le **CLS Token** pour capturer le contexte sémantique profond en 384 dimensions[cite: 1].
 * **Classification :** Machine à Vecteurs de Support Linéaire (**LinearSVC**) couplée à `class_weight='balanced'`[cite: 1].
 
-### 🏆 04. CONFIGURATION GAGNANTE : Fusion en 4 Pôles + TF-IDF + Régression Logistique
+### 04. CONFIGURATION GAGNANTE : Fusion en 4 Pôles + TF-IDF + Régression Logistique
 * **Le Secret du Succès :** La fusion scientifique des 7 classes originales hautement chevauchantes en **4 Pôles Cliniques Majeurs** distincts (`Anxiety_Stress`, `Bipolar_Personality`, `Depression_Suicidal`, `Normal`)[cite: 1].
 * **Vectorisation Optimale :** Extraction **TF-IDF multiniveau** (unigrammes et bigrammes, `max_features=15000`) avec pondération sous-linéaire[cite: 1].
 * **Résultats obtenus :** Un **F1-Macro exceptionnel de 0.8997** validé par une **Cross-Validation à 5 folds**[cite: 1].
 
 ---
 
-## 📈 Tableau Comparatif des Performances
+## Tableau Comparatif des Performances
 
 | Pipeline Algorithmique | Extraction de Features | Gestion du Déséquilibre | F1-Score (Macro) | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **Expérimentation I** | Word2Vec (Skip-gram) | SMOTE | 0.8120 | Évalué[cite: 1] |
-| **Expérimentation II** | BERT (Transformers) | Class Weights | 0.8540 | Évalué[cite: 1] |
-| **Configuration Finale**| **TF-IDF (Bi-grams)** | **Fusion en 4 Pôles** | **0.8997** | 🏆 **Sélectionné**[cite: 1] |
+| **Expérimentation I** | Word2Vec (Skip-gram) | SMOTE | 0.8120 | Évalué |
+| **Expérimentation II** | BERT (Transformers) | Class Weights | 0.8540 | Évalué |
+| **Configuration Finale**| **TF-IDF (Bi-grams)** | **Fusion en 4 Pôles** | **0.8997** |  **Sélectionné** |
 
 ---
 
-## 🛠️ Architecture Technique Globale & Structure
+##  Architecture Technique Globale & Structure
 
 ```text
 Mental-Health-AI-Chatbot/
