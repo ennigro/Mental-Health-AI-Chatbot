@@ -5,6 +5,34 @@ Une solution logicielle de pointe (**Full-Stack AI Application**) capable d'anal
 Ce projet s'inscrit dans le cadre du **Master IAOC-Intelligence Artificielle et Objets Connectés** à la **Faculté des Sciences de Kénitra-Université Ibn Tofail **.
 
 ---
+## 📸 Aperçu de l'Interface Utilisateur (Dynamic UI Showcase)
+
+L'interface utilisateur de **ChatAssistant IA** s'adapte graphiquement et dynamiquement (changement de thème, de bordures et de couleurs) en temps réel selon le pôle de santé mentale détecté par nos algorithmes :
+
+### 🚨 1. Continuum Dépressif & Suicidaire (`DEPRESSION_SUICIDAL`)
+*Détection critique menant à une alerte rouge visuelle instantanée accompagnée de conseils d'orientation.*
+
+<p align="center">
+  <img src="./frontend/public/screen1.png" alt="Alerte Dépression et Suicide" width="90%" />
+</p>
+
+---
+
+### ⚠️ 2. Tension Psychologique & Anxiété (`ANXIETY_STRESS`)
+*Détection du stress aigu entraînant une adaptation de l'interface vers des tons chauds d'accompagnement.*
+
+<p align="center">
+  <img src="./frontend/public/screen2.png" alt="Détection Anxiété et Stress" width="90%" />
+</p>
+
+---
+
+### ✅ 3. Groupe Témoin Stable (`NORMAL`)
+*Interface épurée et stable pour les expressions textuelles quotidiennes neutres ou positives.*
+
+<p align="center">
+  <img src="./frontend/public/screen3.png" alt="État Normal et Stable" width="90%" />
+</p>
 
 ## 📊 Pipeline de Recherche & Choix Algorithmiques (Les Notebooks)
 
